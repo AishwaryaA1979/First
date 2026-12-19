@@ -1,0 +1,19 @@
+h1 {
+    color: rgb(37, 37, 140);
+    font-style: italic;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: rgb(101, 35, 162);
+    font-style: italic;
+    font-size: larger;
+    text-align: center;
+}
+
+p {
+    color: rgb(101, 35, 162);
+    font-size: larger;
+    text-align: center;
+}
