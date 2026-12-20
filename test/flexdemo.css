@@ -1,0 +1,13 @@
+.container {
+    background-color: firebrick;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.demo {
+    background-color: mediumslateblue;
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+}
